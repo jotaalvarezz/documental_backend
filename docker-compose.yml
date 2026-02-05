@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   app:
     build:
@@ -51,6 +49,7 @@ services:
 networks:
   laravel:
     driver: bridge
+    name: documental
 
 volumes:
   mysql_data:
